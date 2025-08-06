@@ -1,0 +1,45 @@
+.bg{
+    background-color: #2C3E50;
+}
+.b{
+    color: #2C3E50;
+}
+.bb{
+    color: #ffff;
+}
+
+.bgg {
+    background-color: #1ABC9C;
+   
+}
+.active{
+    background-color: #1ABC9C;
+    border-radius:10%;
+}
+.bggg{
+    background-color: #1A252F;
+}
+.bgggg{
+    background-color: #ffff;
+}
+
+.line {
+    height: 4px;
+    width: 80px;
+   
+}
+
+.layer{
+    transition: all .4s ease-in-out;
+}
+
+.inner:hover .layer{
+    background-color: #29B197;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    opacity: .9;
+
+}
+
